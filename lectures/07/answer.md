@@ -99,6 +99,6 @@
 
 <!-- 宿題まで書き終え、もう AWS を使わないと決めたときに片付けて、この欄を書いて push します。 -->
 
-- 片付けの状況：済 / 後で行う（予定の時期：　　）
-- `terraform destroy` の最後の行：
-- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
+- 片付けの状況：済（2026-12-07）
+- `terraform destroy` の最後の行：`Destroy complete! Resources: 36 destroyed.`
+- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：`バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。`（Versions 8 件、DeleteMarkers 4 件も削除）
